@@ -1,7 +1,8 @@
-﻿using System;
+﻿using AI.KornSW.Providers;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System;
 using System.ComponentModel;
 using System.Reflection;
-using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace AI.KornSW {
 
@@ -11,9 +12,21 @@ namespace AI.KornSW {
     [TestMethod()]
     public void OpenAiProviderTest1() {
 
-     //Assert.AreEqual(863154666, inferredId);
+      DynamicAiServiceFactory.AiOperationsProvider = new OpenAiProvider("???");
+
+      IMeinTool tool = DynamicAiServiceFactory.CreateInstance<IMeinTool>(ImplementationMode.AiGeneratedInmemoryCode);
+
+      int erg = tool.MultipliziereDieDifferenzZweiterZahlenMitSichSelbst(3, 7);
+
+      Assert.AreEqual(16, erg);
 
     }
+
+  }
+
+  public interface IMeinTool {
+
+      int MultipliziereDieDifferenzZweiterZahlenMitSichSelbst(int ZahlA, int ZahlB);
 
   }
 
