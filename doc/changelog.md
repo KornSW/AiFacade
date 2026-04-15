@@ -7,7 +7,13 @@ This files contains a version history including all changes relevant for semanti
 
 ## Upcoming Changes
 
-* **new Feature**: added 'KornSW.AiFacade.UJMW'
+*(none)*
+
+
+
+## v 0.2.0
+released **2026-04-15**, including:
+ - **new Feature**: added 'KornSW.AiFacade.UJMW'
 
 
 
